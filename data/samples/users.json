@@ -1,0 +1,14 @@
+{
+  "_id": {"$oid": "680000000000000000000001"},
+  "name": "Alex Morgan",
+  "email": "alex@example.com",
+  "role": "user",
+  "createdAt": {"$date": "2026-12-01T10:00:00Z"},
+  "subscription": {
+    "subscriptionId": {"$oid": "680000000000000000000002"},
+    "plan": "premium",
+    "status": "active",
+    "startDate": {"$date": "2026-12-01T10:00:00Z"},
+    "endDate": {"$date": "2027-01-01T10:00:00Z"}
+  }
+}

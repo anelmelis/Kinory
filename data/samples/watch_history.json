@@ -1,0 +1,9 @@
+{
+  "_id": {"$oid": "680000000000000000000004"},
+  "userId": {"$oid": "680000000000000000000001"},
+  "titleId": {"$oid": "680000000000000000000003"},
+  "titleName": "Beyond the Horizon",
+  "progress": 2400,
+  "watchedAt": {"$date": "2026-12-20T18:30:00Z"},
+  "completed": false
+} 

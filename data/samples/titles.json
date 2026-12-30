@@ -1,0 +1,19 @@
+{
+  "_id": {"$oid": "680000000000000000000003"},
+  "title": "Beyond the Horizon",
+  "genres": ["Drama", "Adventure"],
+  "releaseYear": 2024,
+  "duration": 125,
+  "description": "A journey beyond the known world.",
+  "ratingStats": {
+    "avg": {"$numberDouble": "8.0"},
+    "count": 1
+  },
+  "recentRatings": [
+    {
+      "ratingId": {"$oid": "680000000000000000000005"},
+      "score": 8,
+      "createdAt": {"$date": "2026-12-21T12:00:00Z"}
+    }
+  ]
+}
