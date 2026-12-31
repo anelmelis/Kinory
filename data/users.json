@@ -1,0 +1,2297 @@
+[
+  {
+    "_id": {
+      "$oid": "000000000000000000000001"
+    },
+    "name": "Dana Martin",
+    "email": "dana.martin1@example.com",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-01-12T16:16:21.994Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003e9"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-07-23T10:48:57.610Z"
+      },
+      "endDate": {
+        "$date": "2026-08-22T10:48:57.610Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000002"
+    },
+    "name": "Mira Morgan",
+    "email": "mira.morgan2@example.com",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-04-24T21:00:21.829Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003ea"
+      },
+      "plan": "basic",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-06-28T09:17:22.810Z"
+      },
+      "endDate": {
+        "$date": "2026-07-28T09:17:22.810Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000003"
+    },
+    "name": "Adam Taylor",
+    "email": "adam.taylor3@example.com",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-04-20T23:49:14.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000004"
+    },
+    "name": "Olivia Lee",
+    "email": "olivia.lee4@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-17T03:37:59.434Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000005"
+    },
+    "name": "Albina Walker",
+    "email": "albina.walker5@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-13T03:29:11.319Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000006"
+    },
+    "name": "Adil Morgan",
+    "email": "adil.morgan6@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-24T16:58:52.579Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003ee"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-07-11T16:32:20.997Z"
+      },
+      "endDate": {
+        "$date": "2026-08-10T16:32:20.997Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000007"
+    },
+    "name": "David Wilson",
+    "email": "david.wilson7@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-04T05:35:24.504Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003ef"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-23T20:34:50.470Z"
+      },
+      "endDate": {
+        "$date": "2026-07-23T20:34:50.470Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000008"
+    },
+    "name": "Alina Wilson",
+    "email": "alina.wilson8@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-11T12:20:37.759Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f0"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-08T02:14:28.013Z"
+      },
+      "endDate": {
+        "$date": "2026-07-08T02:14:28.013Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000009"
+    },
+    "name": "Arman Morgan",
+    "email": "arman.morgan9@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-14T18:08:15.629Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f1"
+      },
+      "plan": "premium",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-11T19:47:21.866Z"
+      },
+      "endDate": {
+        "$date": "2027-01-10T19:47:21.866Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000a"
+    },
+    "name": "Alina Lee",
+    "email": "alina.lee10@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-03T08:19:15.091Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f2"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-03-20T04:14:16.643Z"
+      },
+      "endDate": {
+        "$date": "2026-04-19T04:14:16.643Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000b"
+    },
+    "name": "Sofia Morgan",
+    "email": "sofia.morgan11@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-01T10:24:37.003Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000c"
+    },
+    "name": "Sofia Parker",
+    "email": "sofia.parker12@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-15T08:54:41.101Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000d"
+    },
+    "name": "Dana Davis",
+    "email": "dana.davis13@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-10T20:07:41.591Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f5"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-27T02:10:33.643Z"
+      },
+      "endDate": {
+        "$date": "2026-09-26T02:10:33.643Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000e"
+    },
+    "name": "Daniel Walker",
+    "email": "daniel.walker14@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-22T15:28:35.326Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f6"
+      },
+      "plan": "basic",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-10-17T22:06:46.015Z"
+      },
+      "endDate": {
+        "$date": "2026-11-16T22:06:46.015Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000000f"
+    },
+    "name": "Mira Miller",
+    "email": "mira.miller15@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-11T21:45:02.728Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000010"
+    },
+    "name": "Amina Anderson",
+    "email": "amina.anderson16@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-17T01:55:59.431Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f8"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-06T05:49:20.433Z"
+      },
+      "endDate": {
+        "$date": "2026-07-06T05:49:20.433Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000011"
+    },
+    "name": "Timur Davis",
+    "email": "timur.davis17@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-31T12:37:00.241Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003f9"
+      },
+      "plan": "basic",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-13T13:12:47.326Z"
+      },
+      "endDate": {
+        "$date": "2027-01-12T13:12:47.326Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000012"
+    },
+    "name": "Ethan Martin",
+    "email": "ethan.martin18@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-17T13:10:03.673Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003fa"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-11-07T11:06:10.330Z"
+      },
+      "endDate": {
+        "$date": "2026-12-07T11:06:10.330Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000013"
+    },
+    "name": "Alex Martin",
+    "email": "alex.martin19@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-23T01:53:14.277Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000014"
+    },
+    "name": "Amina Clark",
+    "email": "amina.clark20@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-15T16:16:23.433Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003fc"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-11-26T10:25:43.072Z"
+      },
+      "endDate": {
+        "$date": "2026-12-26T10:25:43.072Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000015"
+    },
+    "name": "Dias Smith",
+    "email": "dias.smith21@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-31T17:55:58.830Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003fd"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-04T14:04:04.310Z"
+      },
+      "endDate": {
+        "$date": "2026-07-04T14:04:04.310Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000016"
+    },
+    "name": "Nora King",
+    "email": "nora.king22@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-24T18:14:08.001Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000017"
+    },
+    "name": "Alex Taylor",
+    "email": "alex.taylor23@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-26T00:49:37.298Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "0000000000000000000003ff"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-07-02T15:56:44.853Z"
+      },
+      "endDate": {
+        "$date": "2026-08-01T15:56:44.853Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000018"
+    },
+    "name": "Sofia Miller",
+    "email": "sofia.miller24@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-24T02:23:15.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000019"
+    },
+    "name": "Amina Smith",
+    "email": "amina.smith25@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-15T04:21:49.485Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000401"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-30T13:55:31.337Z"
+      },
+      "endDate": {
+        "$date": "2026-08-29T13:55:31.337Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001a"
+    },
+    "name": "Adil Brown",
+    "email": "adil.brown26@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-10T08:18:14.716Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001b"
+    },
+    "name": "Albina Morgan",
+    "email": "albina.morgan27@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-31T02:07:14.652Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001c"
+    },
+    "name": "Alex Taylor",
+    "email": "alex.taylor28@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-30T06:49:25.522Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001d"
+    },
+    "name": "Albina Johnson",
+    "email": "albina.johnson29@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-22T01:06:20.461Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000405"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-12-18T00:11:46.391Z"
+      },
+      "endDate": {
+        "$date": "2027-01-17T00:11:46.391Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001e"
+    },
+    "name": "Timur Anderson",
+    "email": "timur.anderson30@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-24T18:56:47.651Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000406"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-29T20:57:45.572Z"
+      },
+      "endDate": {
+        "$date": "2026-09-28T20:57:45.572Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000001f"
+    },
+    "name": "Aziza Parker",
+    "email": "aziza.parker31@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-23T13:06:51.219Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000407"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-03-25T23:58:44.979Z"
+      },
+      "endDate": {
+        "$date": "2026-04-24T23:58:44.979Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000020"
+    },
+    "name": "Alina Wilson",
+    "email": "alina.wilson32@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-01T12:46:38.205Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000021"
+    },
+    "name": "Adil Johnson",
+    "email": "adil.johnson33@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-14T16:58:39.191Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000409"
+      },
+      "plan": "basic",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-09-10T05:14:32.474Z"
+      },
+      "endDate": {
+        "$date": "2026-10-10T05:14:32.474Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000022"
+    },
+    "name": "David Taylor",
+    "email": "david.taylor34@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-01T09:58:12.547Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000023"
+    },
+    "name": "Nora Anderson",
+    "email": "nora.anderson35@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-11T21:56:11.033Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000040b"
+      },
+      "plan": "premium",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-27T05:24:47.392Z"
+      },
+      "endDate": {
+        "$date": "2027-01-26T05:24:47.392Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000024"
+    },
+    "name": "Emma Clark",
+    "email": "emma.clark36@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-06T23:04:46.039Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000040c"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-04-20T04:19:18.501Z"
+      },
+      "endDate": {
+        "$date": "2026-05-20T04:19:18.501Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000025"
+    },
+    "name": "David Wilson",
+    "email": "david.wilson37@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-10T15:23:54.593Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000040d"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-12-13T10:55:25.033Z"
+      },
+      "endDate": {
+        "$date": "2027-01-12T10:55:25.033Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000026"
+    },
+    "name": "Ethan Anderson",
+    "email": "ethan.anderson38@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-11T01:13:31.779Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000027"
+    },
+    "name": "Aziza Taylor",
+    "email": "aziza.taylor39@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-21T08:57:18.638Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000040f"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-23T09:22:20.842Z"
+      },
+      "endDate": {
+        "$date": "2026-11-22T09:22:20.842Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000028"
+    },
+    "name": "Ethan Wilson",
+    "email": "ethan.wilson40@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-05T08:15:48.018Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000410"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-08T20:56:35.503Z"
+      },
+      "endDate": {
+        "$date": "2026-08-07T20:56:35.503Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000029"
+    },
+    "name": "Anel Johnson",
+    "email": "anel.johnson41@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-27T00:25:04.539Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000411"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-12T10:52:23.949Z"
+      },
+      "endDate": {
+        "$date": "2026-08-11T10:52:23.949Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002a"
+    },
+    "name": "Albina Brown",
+    "email": "albina.brown42@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-06T21:52:34.967Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000412"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-26T16:12:56.934Z"
+      },
+      "endDate": {
+        "$date": "2026-08-25T16:12:56.934Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002b"
+    },
+    "name": "Alina Clark",
+    "email": "alina.clark43@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-05T20:29:27.787Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002c"
+    },
+    "name": "Ethan Johnson",
+    "email": "ethan.johnson44@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-02T16:54:01.015Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000414"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-11-23T09:18:56.852Z"
+      },
+      "endDate": {
+        "$date": "2026-12-23T09:18:56.852Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002d"
+    },
+    "name": "Olivia Smith",
+    "email": "olivia.smith45@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-28T15:25:55.718Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002e"
+    },
+    "name": "Daniel Walker",
+    "email": "daniel.walker46@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-31T05:42:16.391Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000416"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-09-21T21:25:45.868Z"
+      },
+      "endDate": {
+        "$date": "2026-10-21T21:25:45.868Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000002f"
+    },
+    "name": "Dana Anderson",
+    "email": "dana.anderson47@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-05T13:27:21.667Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000030"
+    },
+    "name": "Nora Walker",
+    "email": "nora.walker48@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-07T17:41:48.485Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000418"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-02-15T13:14:22.636Z"
+      },
+      "endDate": {
+        "$date": "2026-03-17T13:14:22.636Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000031"
+    },
+    "name": "Amina Smith",
+    "email": "amina.smith49@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-22T14:38:37.630Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000419"
+      },
+      "plan": "basic",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-13T22:55:06.334Z"
+      },
+      "endDate": {
+        "$date": "2027-01-12T22:55:06.334Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000032"
+    },
+    "name": "Timur Lee",
+    "email": "timur.lee50@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-26T05:27:54.485Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041a"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-11T02:02:35.565Z"
+      },
+      "endDate": {
+        "$date": "2026-07-11T02:02:35.565Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000033"
+    },
+    "name": "Amina Clark",
+    "email": "amina.clark51@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-16T17:18:59.612Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041b"
+      },
+      "plan": "premium",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-16T18:58:14.872Z"
+      },
+      "endDate": {
+        "$date": "2027-01-15T18:58:14.872Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000034"
+    },
+    "name": "Mira Martin",
+    "email": "mira.martin52@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-28T12:27:54.979Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041c"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-07T20:14:50.984Z"
+      },
+      "endDate": {
+        "$date": "2026-09-06T20:14:50.984Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000035"
+    },
+    "name": "Anel Taylor",
+    "email": "anel.taylor53@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-15T11:53:17.781Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041d"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-17T15:18:35.398Z"
+      },
+      "endDate": {
+        "$date": "2026-11-16T15:18:35.398Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000036"
+    },
+    "name": "Alina Davis",
+    "email": "alina.davis54@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-20T03:36:56.446Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041e"
+      },
+      "plan": "basic",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-03-21T08:35:48.408Z"
+      },
+      "endDate": {
+        "$date": "2026-04-20T08:35:48.408Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000037"
+    },
+    "name": "Timur Miller",
+    "email": "timur.miller55@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-23T14:08:34.829Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000041f"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-02-27T00:38:16.162Z"
+      },
+      "endDate": {
+        "$date": "2026-03-29T00:38:16.162Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000038"
+    },
+    "name": "Aziza Davis",
+    "email": "aziza.davis56@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-02T07:08:06.400Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000039"
+    },
+    "name": "Alina Martin",
+    "email": "alina.martin57@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-21T02:00:12.798Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000421"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-03-30T06:22:24.526Z"
+      },
+      "endDate": {
+        "$date": "2026-04-29T06:22:24.526Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003a"
+    },
+    "name": "Alina Wilson",
+    "email": "alina.wilson58@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-20T06:10:44.916Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000422"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-02T15:43:03.188Z"
+      },
+      "endDate": {
+        "$date": "2026-11-01T15:43:03.188Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003b"
+    },
+    "name": "Albina Lee",
+    "email": "albina.lee59@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-13T19:38:44.656Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000423"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-25T16:06:56.839Z"
+      },
+      "endDate": {
+        "$date": "2026-09-24T16:06:56.839Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003c"
+    },
+    "name": "Dias Johnson",
+    "email": "dias.johnson60@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-16T11:25:17.021Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003d"
+    },
+    "name": "Emma Brown",
+    "email": "emma.brown61@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-21T08:10:57.879Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000425"
+      },
+      "plan": "premium",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-09T11:48:51.109Z"
+      },
+      "endDate": {
+        "$date": "2027-01-08T11:48:51.109Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003e"
+    },
+    "name": "Mira Lee",
+    "email": "mira.lee62@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-14T19:08:45.828Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000003f"
+    },
+    "name": "Nora Walker",
+    "email": "nora.walker63@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-11T12:18:08.597Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000040"
+    },
+    "name": "David Brown",
+    "email": "david.brown64@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-27T23:07:06.052Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000428"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-29T20:58:12.831Z"
+      },
+      "endDate": {
+        "$date": "2026-07-29T20:58:12.831Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000041"
+    },
+    "name": "Daniel Morgan",
+    "email": "daniel.morgan65@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-10T19:12:16.107Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000429"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-17T07:16:56.083Z"
+      },
+      "endDate": {
+        "$date": "2026-09-16T07:16:56.083Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000042"
+    },
+    "name": "Timur Davis",
+    "email": "timur.davis66@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-05T04:46:47.485Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000043"
+    },
+    "name": "Albina Morgan",
+    "email": "albina.morgan67@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-23T07:57:59.844Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000044"
+    },
+    "name": "Daniel Clark",
+    "email": "daniel.clark68@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-08T12:36:37.573Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000042c"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-03-18T10:32:29.203Z"
+      },
+      "endDate": {
+        "$date": "2026-04-17T10:32:29.203Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000045"
+    },
+    "name": "Emma Davis",
+    "email": "emma.davis69@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-23T23:15:13.375Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000046"
+    },
+    "name": "Dana Taylor",
+    "email": "dana.taylor70@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-10T15:30:49.871Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000047"
+    },
+    "name": "David Morgan",
+    "email": "david.morgan71@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-22T09:11:33.757Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000048"
+    },
+    "name": "Mira Parker",
+    "email": "mira.parker72@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-21T04:36:35.199Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000430"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-09-19T19:56:47.797Z"
+      },
+      "endDate": {
+        "$date": "2026-10-19T19:56:47.797Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000049"
+    },
+    "name": "Sofia Davis",
+    "email": "sofia.davis73@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-09T04:01:51.775Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004a"
+    },
+    "name": "Emma Miller",
+    "email": "emma.miller74@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-24T16:31:51.318Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000432"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-15T13:25:40.393Z"
+      },
+      "endDate": {
+        "$date": "2026-11-14T13:25:40.393Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004b"
+    },
+    "name": "Adam Anderson",
+    "email": "adam.anderson75@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-26T17:47:37.959Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000433"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-17T22:24:56.304Z"
+      },
+      "endDate": {
+        "$date": "2026-11-16T22:24:56.304Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004c"
+    },
+    "name": "Dias Johnson",
+    "email": "dias.johnson76@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-27T14:36:09.996Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000434"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-07-07T04:09:16.852Z"
+      },
+      "endDate": {
+        "$date": "2026-08-06T04:09:16.852Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004d"
+    },
+    "name": "Sofia Clark",
+    "email": "sofia.clark77@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-01T10:20:13.558Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004e"
+    },
+    "name": "Emma Brown",
+    "email": "emma.brown78@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-19T16:59:28.830Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000004f"
+    },
+    "name": "Emma Miller",
+    "email": "emma.miller79@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-13T08:24:24.453Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000050"
+    },
+    "name": "Anel Martin",
+    "email": "anel.martin80@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-22T02:02:24.868Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000438"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-03-27T22:22:47.663Z"
+      },
+      "endDate": {
+        "$date": "2026-04-26T22:22:47.663Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000051"
+    },
+    "name": "Anel Miller",
+    "email": "anel.miller81@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-19T00:18:27.175Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000439"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-09-18T09:34:12.814Z"
+      },
+      "endDate": {
+        "$date": "2026-10-18T09:34:12.814Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000052"
+    },
+    "name": "Aziza Wilson",
+    "email": "aziza.wilson82@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-13T19:50:14.213Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000043a"
+      },
+      "plan": "basic",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-28T10:04:59.379Z"
+      },
+      "endDate": {
+        "$date": "2027-01-27T10:04:59.379Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000053"
+    },
+    "name": "Olivia Anderson",
+    "email": "olivia.anderson83@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-21T10:29:54.496Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000043b"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-14T23:30:43.758Z"
+      },
+      "endDate": {
+        "$date": "2026-09-13T23:30:43.758Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000054"
+    },
+    "name": "Arman Anderson",
+    "email": "arman.anderson84@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-03T07:21:17.653Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000055"
+    },
+    "name": "Daniel Parker",
+    "email": "daniel.parker85@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-09T22:38:39.363Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000043d"
+      },
+      "plan": "basic",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-04-19T08:53:57.716Z"
+      },
+      "endDate": {
+        "$date": "2026-05-19T08:53:57.716Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000056"
+    },
+    "name": "Dias Brown",
+    "email": "dias.brown86@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-17T18:10:58.809Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000057"
+    },
+    "name": "Anel Johnson",
+    "email": "anel.johnson87@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-13T14:09:20.810Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000058"
+    },
+    "name": "Nora Clark",
+    "email": "nora.clark88@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-18T20:26:42.889Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000059"
+    },
+    "name": "Dana Clark",
+    "email": "dana.clark89@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-30T07:59:26.781Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000441"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-30T04:07:59.924Z"
+      },
+      "endDate": {
+        "$date": "2026-07-30T04:07:59.924Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005a"
+    },
+    "name": "Olivia Johnson",
+    "email": "olivia.johnson90@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-23T18:41:27.856Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005b"
+    },
+    "name": "Arman Brown",
+    "email": "arman.brown91@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-01T10:00:35.437Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000443"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-15T09:20:10.317Z"
+      },
+      "endDate": {
+        "$date": "2026-08-14T09:20:10.317Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005c"
+    },
+    "name": "David King",
+    "email": "david.king92@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-01T10:04:21.148Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000444"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-11-07T20:30:40.924Z"
+      },
+      "endDate": {
+        "$date": "2026-12-07T20:30:40.924Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005d"
+    },
+    "name": "Sofia Martin",
+    "email": "sofia.martin93@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-10T01:51:34.273Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005e"
+    },
+    "name": "Alina Davis",
+    "email": "alina.davis94@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-01T21:12:03.964Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000446"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-30T17:32:17.545Z"
+      },
+      "endDate": {
+        "$date": "2026-07-30T17:32:17.545Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000005f"
+    },
+    "name": "Dana Miller",
+    "email": "dana.miller95@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-20T02:23:45.808Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000447"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-11-27T00:06:43.856Z"
+      },
+      "endDate": {
+        "$date": "2026-12-27T00:06:43.856Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000060"
+    },
+    "name": "Dana Wilson",
+    "email": "dana.wilson96@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-22T13:05:24.669Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000061"
+    },
+    "name": "Dana Lee",
+    "email": "dana.lee97@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-16T13:26:05.528Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000449"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-11T07:09:16.664Z"
+      },
+      "endDate": {
+        "$date": "2026-09-10T07:09:16.664Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000062"
+    },
+    "name": "Anel Clark",
+    "email": "anel.clark98@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-02T00:47:52.705Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000044a"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-01-05T03:57:14.765Z"
+      },
+      "endDate": {
+        "$date": "2026-02-04T03:57:14.765Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000063"
+    },
+    "name": "Amina Smith",
+    "email": "amina.smith99@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-18T09:54:08.881Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000044b"
+      },
+      "plan": "premium",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-01T00:51:55.189Z"
+      },
+      "endDate": {
+        "$date": "2026-12-31T00:51:55.189Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000064"
+    },
+    "name": "Timur Davis",
+    "email": "timur.davis100@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-04T11:56:37.084Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000044c"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-18T22:20:03.096Z"
+      },
+      "endDate": {
+        "$date": "2026-08-17T22:20:03.096Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000065"
+    },
+    "name": "Daniel Morgan",
+    "email": "daniel.morgan101@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-26T22:39:49.320Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000066"
+    },
+    "name": "David Wilson",
+    "email": "david.wilson102@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-23T01:42:21.903Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000067"
+    },
+    "name": "Aziza Davis",
+    "email": "aziza.davis103@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-07T07:04:52.800Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000044f"
+      },
+      "plan": "basic",
+      "status": "active",
+      "startDate": {
+        "$date": "2026-12-29T17:21:02.773Z"
+      },
+      "endDate": {
+        "$date": "2027-01-28T17:21:02.773Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000068"
+    },
+    "name": "Sofia Smith",
+    "email": "sofia.smith104@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-24T12:22:39.337Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000069"
+    },
+    "name": "Mira Johnson",
+    "email": "mira.johnson105@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-06T14:40:02.503Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000451"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-08-17T10:44:41.936Z"
+      },
+      "endDate": {
+        "$date": "2026-09-16T10:44:41.936Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006a"
+    },
+    "name": "Amina Taylor",
+    "email": "amina.taylor106@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-09T19:53:49.393Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006b"
+    },
+    "name": "Daniel Miller",
+    "email": "daniel.miller107@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-16T16:14:55.913Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000453"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-10T13:35:03.559Z"
+      },
+      "endDate": {
+        "$date": "2026-08-09T13:35:03.559Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006c"
+    },
+    "name": "Ethan Smith",
+    "email": "ethan.smith108@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-24T03:18:42.024Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000454"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-04-20T23:26:07.709Z"
+      },
+      "endDate": {
+        "$date": "2026-05-20T23:26:07.709Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006d"
+    },
+    "name": "Alex Taylor",
+    "email": "alex.taylor109@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-19T18:45:36.330Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000455"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-06-27T20:10:57.452Z"
+      },
+      "endDate": {
+        "$date": "2026-07-27T20:10:57.452Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006e"
+    },
+    "name": "Ethan Miller",
+    "email": "ethan.miller110@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-03-24T09:05:27.427Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000456"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-04-29T07:50:18.287Z"
+      },
+      "endDate": {
+        "$date": "2026-05-29T07:50:18.287Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "00000000000000000000006f"
+    },
+    "name": "Alex Miller",
+    "email": "alex.miller111@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-06T07:00:36.154Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000457"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-09-30T00:43:57.576Z"
+      },
+      "endDate": {
+        "$date": "2026-10-30T00:43:57.576Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000070"
+    },
+    "name": "Alina Miller",
+    "email": "alina.miller112@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-11T02:13:07.295Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000071"
+    },
+    "name": "Daniel Wilson",
+    "email": "daniel.wilson113@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-18T03:24:03.589Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000459"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-15T00:17:12.695Z"
+      },
+      "endDate": {
+        "$date": "2026-11-14T00:17:12.695Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000072"
+    },
+    "name": "Anel Davis",
+    "email": "anel.davis114@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-08T11:12:35.907Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000073"
+    },
+    "name": "Adam Miller",
+    "email": "adam.miller115@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-26T06:02:26.940Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000045b"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-27T07:24:44.621Z"
+      },
+      "endDate": {
+        "$date": "2026-08-26T07:24:44.621Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000074"
+    },
+    "name": "Aziza Anderson",
+    "email": "aziza.anderson116@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-05-07T11:59:28.280Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000045c"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-09-02T23:12:32.077Z"
+      },
+      "endDate": {
+        "$date": "2026-10-02T23:12:32.077Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000075"
+    },
+    "name": "Alex Parker",
+    "email": "alex.parker117@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-04-21T08:46:02.288Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000076"
+    },
+    "name": "David Taylor",
+    "email": "david.taylor118@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-02-06T11:19:29.277Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000045e"
+      },
+      "plan": "premium",
+      "status": "cancelled",
+      "startDate": {
+        "$date": "2026-08-23T10:45:04.869Z"
+      },
+      "endDate": {
+        "$date": "2026-09-22T10:45:04.869Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000077"
+    },
+    "name": "Dias Anderson",
+    "email": "dias.anderson119@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-07T18:54:17.456Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "00000000000000000000045f"
+      },
+      "plan": "basic",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-10-12T13:58:06.780Z"
+      },
+      "endDate": {
+        "$date": "2026-11-11T13:58:06.780Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "000000000000000000000078"
+    },
+    "name": "Olivia Davis",
+    "email": "olivia.davis120@example.com",
+    "role": "user",
+    "createdAt": {
+      "$date": "2026-01-06T05:38:49.021Z"
+    },
+    "subscription": {
+      "subscriptionId": {
+        "$oid": "000000000000000000000460"
+      },
+      "plan": "premium",
+      "status": "expired",
+      "startDate": {
+        "$date": "2026-07-08T16:12:23.528Z"
+      },
+      "endDate": {
+        "$date": "2026-08-07T16:12:23.528Z"
+      }
+    }
+  }
+]

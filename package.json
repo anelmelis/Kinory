@@ -1,0 +1,28 @@
+{
+  "name": "kinory",
+  "version": "1.0.0",
+  "description": "Movie Streaming Service",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anelmelis/Kinory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anelmelis/Kinory/issues"
+  },
+  "homepage": "https://github.com/anelmelis/Kinory#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^8.0.0"
+  }
+}
