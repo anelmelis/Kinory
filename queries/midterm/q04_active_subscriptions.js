@@ -1,3 +1,5 @@
+// Q04 — Operation 7.
+// Which three active subscriptions have the earliest end dates?
 db = db.getSiblingDB("kinory");
 
 const users = db.users.find(

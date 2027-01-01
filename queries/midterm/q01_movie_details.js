@@ -1,3 +1,5 @@
+// Q01 — Operation 1.
+// What are the movie details and recent ratings of Silent Horizon?
 db = db.getSiblingDB("kinory");
 
 const movie = db.titles.findOne(

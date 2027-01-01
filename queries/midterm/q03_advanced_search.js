@@ -1,3 +1,5 @@
+// Q03 — Operation 2.
+// Which Comedy or Adventure movies released since 2000 exclude Horror and Crime and do not last 120 minutes?
 db = db.getSiblingDB("kinory");
 
 const movies = db.titles.find(

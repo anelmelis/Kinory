@@ -1,3 +1,5 @@
+// Q08 — Operation 4.
+// How can viewing progress be increased by one minute while updating the viewing time?
 db = db.getSiblingDB("kinory");
 
 const history = db.watch_history.findOne({

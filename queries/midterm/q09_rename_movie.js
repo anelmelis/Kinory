@@ -1,3 +1,5 @@
+// Q09 — Operation 11.
+// How can a movie be renamed while keeping all copies in watch history consistent?
 db = db.getSiblingDB("kinory");
 
 const movie = db.titles.findOne({

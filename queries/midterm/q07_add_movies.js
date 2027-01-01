@@ -1,3 +1,5 @@
+// Q07 — Operation 11.
+// How can an administrator add multiple movies at once?
 db = db.getSiblingDB("kinory");
 
 const result = db.titles.insertMany([

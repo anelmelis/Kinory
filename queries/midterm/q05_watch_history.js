@@ -1,3 +1,5 @@
+// Q05 — Operation 6.
+// What are the user's three most recent viewing sessions with movie release years and durations?
 db = db.getSiblingDB("kinory");
 
 const history = db.watch_history.aggregate([

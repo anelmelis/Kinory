@@ -1,3 +1,5 @@
+// Q02 — Operation 2.
+// Which Drama or Action movies released after 2010 have a duration of at most 150 minutes?
 db = db.getSiblingDB("kinory");
 
 const movies = db.titles.find(

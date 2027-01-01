@@ -11,7 +11,7 @@ Movie Streaming Service
 ### Team Members
 
 - Melis Anel
-- Albina Onllasyn
+- Albina Onglassyn
 - Aziza Kenzhegali
 
 ## Project Description

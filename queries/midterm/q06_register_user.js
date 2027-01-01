@@ -1,3 +1,5 @@
+// Q06 — Operation 10.
+// How can a new user be registered and retrieved?
 db = db.getSiblingDB("kinory");
 
 const result = db.users.insertOne({

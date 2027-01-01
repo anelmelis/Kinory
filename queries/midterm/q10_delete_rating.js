@@ -1,3 +1,5 @@
+// Q10 — Operation 12.
+// How can a rating be deleted while updating rating statistics and the five most recent ratings?
 db = db.getSiblingDB("kinory");
 
 const movie = db.titles.findOne({
